@@ -1,0 +1,10 @@
+gradio>=6,<7
+streamlit>=1.68,<2
+sentence-transformers>=5.1,<6
+gliner==0.2.30
+# GLiNER's DeBERTa code needs torch.jit.script, so keep torch below 2.9.
+torch>=2.6,<2.9
+# Transformers 5.x works with the huggingface-hub version Gradio 6 needs.
+transformers>=5.0,<5.23
+sentencepiece==0.2.1
+protobuf>=6.33,<7

@@ -1,0 +1,20 @@
+skill,description,example_tools,aliases,test_modifiers,test_context_aliases
+Browser test automation,Automate end-to-end checks for user actions in a web browser.,Playwright; Selenium; Cypress,,,
+API testing,Send requests to a service and verify its status codes and response data.,Postman; REST Assured,,API,
+SQL validation,Query database records to verify that an application saved or updated data correctly.,SQL,,,
+CI integration,Run automated tests as part of a build or on each pull request.,GitHub Actions; Jenkins,,,
+Failure investigation,Read logs and traces to find out why a test failed.,,,,
+Performance testing,Measure response times and error rates when many users send requests at once.,JMeter; k6,,performance,
+Mobile test automation,Automate user interactions and checks in native mobile applications.,Appium; Espresso; XCUITest,,,
+Test design,Turn acceptance criteria into test cases including boundaries and unusual inputs.,,,,
+Exploratory testing,Manually explore a feature to uncover problems outside scripted test cases.,,,exploratory,
+Unit testing,Test an individual function or class in isolation.,JUnit; pytest,,unit,
+Test automation framework development,Design and maintain the shared framework used to author and run automated tests.,,automated test framework; automated test frameworks; automated testing framework; automated testing frameworks; test automation framework; test automation frameworks; automation test framework; automation test frameworks,,automation framework; automation frameworks
+Web testing,Test a website's pages and interactions in a browser.,,,web,
+Batch testing,Verify scheduled batch jobs and their output data.,,,batch,
+Integration testing,Check that connected components work correctly together.,,,integration,
+Functional testing,Verify that a feature behaves according to its functional requirements.,,,functional,
+Regression testing,Rerun checks after changes to detect unintended changes in behavior.,,,regression,
+User acceptance testing,Confirm with users that the software meets their business needs.,,UAT,user acceptance; UAT,
+End-to-end testing,Exercise a complete workflow across the system from start to finish.,,,end-to-end; end to end; E2E,
+Test automation development,Build reusable scripts and assets that automate repeatable tests.,,automated test scripts; test automation scripts; test automation assets,,automation scripts; automation assets
